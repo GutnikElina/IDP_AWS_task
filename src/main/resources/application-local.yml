@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:${POSTGRES_PORT:5433}/${POSTGRES_DB:imagedb}
+    username: ${POSTGRES_USER:devuser}
+    password: ${POSTGRES_PASSWORD:devpassword}
+  jpa:
+    hibernate:
+      ddl-auto: update
+  cloud:
+    aws:
+      region:
+        static: ${AWS_REGION:us-east-1}
+      credentials:
+        static:
+          access-key: test
+          secret-key: test
+      s3:
+        endpoint: http://localhost:4566
+        path-style-access-enabled: true
+
+logging:
+  level:
+    org.hibernate.SQL: debug

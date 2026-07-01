@@ -1,0 +1,7 @@
+.env
+volume/
+target/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: aws-image-app
+  profiles:
+    active: local
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 15MB
+  jpa:
+    open-in-view: false
+
+app:
+  s3:
+    bucket-name: ${S3_BUCKET_NAME:image-bucket}
