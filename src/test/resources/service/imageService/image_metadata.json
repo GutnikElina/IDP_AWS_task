@@ -1,0 +1,7 @@
+{
+  "id": 1,
+  "fileName": "a1b2c3d4_test_image.png",
+  "s3Url": "http://localhost:4566/image-bucket/a1b2c3d4_test_image.png",
+  "size": 1024,
+  "contentType": "image/png"
+}
